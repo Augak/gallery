@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Next.js Conf photo gallery</title>
+  <desc id="desc">Abstract decorative collage of vivid photo-like panels on a deep navy background.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101322"/><stop offset="1" stop-color="#202b4d"/></linearGradient>
+    <linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb45f"/><stop offset="1" stop-color="#ed6a72"/></linearGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4cd1c5"/><stop offset="1" stop-color="#398de2"/></linearGradient>
+    <linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#be8cff"/><stop offset="1" stop-color="#657af5"/></linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <circle cx="1000" cy="55" r="190" fill="#6477f5" opacity=".12"/>
+  <g transform="translate(760 42) rotate(-8 170 100)">
+    <rect x="0" y="16" width="170" height="112" rx="15" fill="url(#a)"/>
+    <rect x="188" y="0" width="198" height="140" rx="15" fill="url(#b)"/>
+    <rect x="34" y="146" width="198" height="112" rx="15" fill="url(#c)"/>
+    <rect x="252" y="158" width="144" height="94" rx="15" fill="#f4cc70"/>
+    <path d="M20 91 59 55l29 26 23-21 42 40H20Z" fill="#fff" opacity=".72"/>
+    <circle cx="133" cy="43" r="12" fill="#fff" opacity=".8"/>
+    <path d="M206 104 247 51l45 39 31-27 44 48H206Z" fill="#fff" opacity=".62"/>
+    <circle cx="341" cy="31" r="12" fill="#fff" opacity=".8"/>
+  </g>
+  <g transform="translate(68 76)">
+    <rect width="48" height="48" rx="14" fill="#f5a45d"/>
+    <path d="M11 14h26v20H11z" fill="none" stroke="#151827" stroke-width="3" rx="3"/>
+    <circle cx="19" cy="21" r="3" fill="#151827"/>
+    <path d="m12 31 8-7 5 4 5-5 6 8" fill="none" stroke="#151827" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="68" y="170" fill="#f7f8ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="37" font-weight="750" letter-spacing=".3">A gallery for the moments</text>
+  <text x="70" y="211" fill="#b9c3e6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" letter-spacing="2.2">NEXT.JS CONF 2022 · CLOUDINARY · TAILWIND</text>
+  <path d="M70 246h395" stroke="#6678ee" stroke-width="4" stroke-linecap="round"/>
+</svg>
