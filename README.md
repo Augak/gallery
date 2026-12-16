@@ -1,31 +1,73 @@
-# Next.js & Cloudinary example app
+<p align="center">
+  <img src="assets/readme-banner.svg" alt="Decorative Next.js Conf photo-gallery banner" width="100%">
+</p>
 
-This example shows how to create an image gallery site using Next.js, [Cloudinary](https://cloudinary.com), and [Tailwind](https://tailwindcss.com).
+<h1 align="center">Next.js Conf 2022 Photo Gallery</h1>
 
-## Deploy your own
+<p align="center">A Next.js and Cloudinary gallery example, styled with Tailwind CSS and built around the 2022 conference photo collection.</p>
 
-Deploy the example using [Vercel](https://vercel.com?utm_source=github&utm_medium=readme&utm_campaign=next-example) or view the demo [here](https://nextconf-images.vercel.app/)
+<p align="center">
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-gallery-111111?logo=nextdotjs">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-UI-3178C6?logo=typescript&logoColor=white">
+  <img alt="Cloudinary" src="https://img.shields.io/badge/Cloudinary-images-3448C5?logo=cloudinary&logoColor=white">
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind-CSS-06B6D4?logo=tailwindcss&logoColor=white">
+</p>
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/vercel/next.js/tree/canary/examples/with-cloudinary&project-name=nextjs-image-gallery&repository-name=with-cloudinary&env=NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME,CLOUDINARY_API_KEY,CLOUDINARY_API_SECRET,CLOUDINARY_FOLDER&envDescription=API%20Keys%20from%20Cloudinary%20needed%20to%20run%20this%20application.)
+> This is a conference-gallery example, not a general-purpose photo-hosting service. The gallery loads its image list from the Cloudinary folder you configure.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+## What it does
 
-## How to use
+- Builds a responsive photo grid from a Cloudinary folder (up to 400 results).
+- Opens photos in a navigable modal with direct photo routes and keyboard navigation.
+- Generates low-resolution blur placeholders for the gallery images.
+- Includes a Cloudinary-backed Next.js setup and Tailwind styling.
 
-Execute [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app) with [npm](https://docs.npmjs.com/cli/init), [Yarn](https://yarnpkg.com/lang/en/docs/cli/create/), or [pnpm](https://pnpm.io) to bootstrap the example:
+## Existing visual asset
+
+The repository already contains a genuine conference-photo collage at [`public/og-image.png`](public/og-image.png). It is the project's social preview artwork—not a screenshot of the running interface—and remains the only gallery imagery committed here.
+
+<p align="center">
+  <img src="public/og-image.png" alt="Existing Next.js Conf photo collage from public/og-image.png" width="720">
+</p>
+
+## Run it locally
+
+Use a supported Node.js installation, then install dependencies:
 
 ```bash
-npx create-next-app --example with-cloudinary with-cloudinary-app
+npm install
+cp .env.local.example .env.local
 ```
+
+Set the following values in `.env.local` using your own Cloudinary account and folder:
+
+```dotenv
+NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME=
+CLOUDINARY_API_KEY=
+CLOUDINARY_API_SECRET=
+CLOUDINARY_FOLDER=
+```
+
+Keep `CLOUDINARY_API_SECRET` private and never commit `.env.local`. Start the development server with:
 
 ```bash
-yarn create next-app --example with-cloudinary with-cloudinary-app
+npm run dev
 ```
 
-```bash
-pnpm create next-app --example with-cloudinary with-cloudinary-app
-```
+Open [http://localhost:3000](http://localhost:3000). The Cloudinary folder must contain images that the configured account can search; the image list is loaded when Next.js builds its static pages.
 
-## References
+## Stack and scripts
 
-- Cloudinary API: https://cloudinary.com/documentation/transformation_reference
+- Next.js, React, TypeScript, Tailwind CSS
+- Cloudinary search and image transformations
+- `npm run dev` — local development
+- `npm run build` / `npm start` — production build and server
+- `npm run lint` — ESLint
+
+## Photo credits and reuse
+
+The demo page credits Josh Edelson, Jenny Morgan, and Gary Sexton for the conference photos. Please retain the original attribution and confirm image rights before reusing or redistributing the photographs. No repository license file is present, so this README does not grant reuse rights.
+
+## Maintainer
+
+Kastine Augak
